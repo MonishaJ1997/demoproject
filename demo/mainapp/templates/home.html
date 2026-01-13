@@ -1,0 +1,223 @@
+
+
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<style>
+      .overview{
+            
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            margin-top: 100px;
+           margin-bottom: 50px;
+            padding: 0;
+            background-color: white;
+        }
+
+      .overview h1 {
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 1em;
+        }
+
+       .overview p {
+            font-size: 15px;
+           font-weight: 600;
+            max-width: 900px;
+            line-height: 1.6;
+            margin: 0 auto;
+        }
+         .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin: 40px 0;
+        }
+
+        .category-container {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+        }
+
+        .category-card {
+            text-align: center;
+            cursor: pointer;
+        }
+
+        .category-card img {
+            width: 320px;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .category-card h3 {
+            margin-top: 20px;
+            font-size: 26px;
+        }
+</style>
+
+<nav class="main-nav">
+    <div class="top-bar">
+        <a href="javascript:history.back()" class="back">← Back</a>
+        <h1 class="logo-text">StepUp.in</h1>
+    </div>
+
+    <div class="menu-bar">
+        <ul class="menu">
+
+            <!-- WOMENS -->
+            <li class="menu-item mega">
+                <a href="{% url 'women' %}"
+                   class="{% if request.resolver_match.url_name == 'women' %}active{% endif %}">
+                   Womens
+                </a>
+
+                <div class="mega-menu">
+                    <div class="mega-grid">
+                        <!-- SAME DROPDOWN CONTENT -->
+                        <div><h4>New Arrivals</h4><p>View all</p></div>
+                        <div><h4>Sandals</h4><p>View all</p><p>Flip Flop</p><p>Mule</p><p>Slider</p><p>Sport</p></div>
+                        <div><h4>Trainers</h4><p>View all</p><p>Easy</p><p>Fasten</p></div>
+                        <div><h4>Canvas</h4><p>View all</p><p>Lace Up</p><p>Slip On</p></div>
+                        <div><h4>Shoes</h4><p>View all</p><p>Brogue</p><p>Casual</p><p>Easy</p><p>Fasten</p><p>Lace up</p><p>Leather</p><p>Loafer</p><p>Oxford</p></div>
+                        <div><h4>Safety Footwear</h4><p>View all</p><p>Boots</p><p>Shoes</p><p>Steel toe cap</p><p>Trainers</p></div>
+                        <div><h4>Boots</h4><p>View all</p><p>Ankle</p><p>Chelsea</p><p>Desert</p><p>Lace up</p><p>Leather</p><p>Pull on</p></div>
+                        <div><h4>Slippers</h4><p>View all</p><p>Full</p><p>Moccasin</p><p>Mule</p></div>
+                    </div>
+                </div>
+            </li>
+
+            <!-- MENS -->
+            <li class="menu-item mega">
+                <a href="{% url 'men' %}"
+                   class="{% if request.resolver_match.url_name == 'men' %}active{% endif %}">
+                   Mens
+                </a>
+
+                <!-- SAME DROPDOWN -->
+                <div class="mega-menu">
+                    <div class="mega-grid">
+                        <!-- (same content copied) -->
+                        <div><h4>New Arrivals</h4><p>View all</p></div>
+                        <div><h4>Sandals</h4><p>View all</p><p>Flip Flop</p><p>Mule</p><p>Slider</p><p>Sport</p></div>
+                        <div><h4>Trainers</h4><p>View all</p><p>Easy</p><p>Fasten</p></div>
+                        <div><h4>Canvas</h4><p>View all</p><p>Lace Up</p><p>Slip On</p></div>
+                        <div><h4>Shoes</h4><p>View all</p><p>Brogue</p><p>Casual</p><p>Easy</p><p>Fasten</p><p>Lace up</p><p>Leather</p><p>Loafer</p><p>Oxford</p></div>
+                        <div><h4>Safety Footwear</h4><p>View all</p><p>Boots</p><p>Shoes</p><p>Steel toe cap</p><p>Trainers</p></div>
+                        <div><h4>Boots</h4><p>View all</p><p>Ankle</p><p>Chelsea</p><p>Desert</p><p>Lace up</p><p>Leather</p><p>Pull on</p></div>
+                        <div><h4>Slippers</h4><p>View all</p><p>Full</p><p>Moccasin</p><p>Mule</p></div>
+                    </div>
+                </div>
+            </li>
+
+            <!-- KIDS -->
+            <li class="menu-item mega">
+                <a href="{% url 'kids' %}"
+                   class="{% if request.resolver_match.url_name == 'kids' %}active{% endif %}">
+                   Kids
+                </a>
+
+                <!-- SAME DROPDOWN -->
+                <div class="mega-menu">
+                    <div class="mega-grid">
+                        <!-- (same content copied) -->
+                        <div><h4>New Arrivals</h4><p>View all</p></div>
+                        <div><h4>Sandals</h4><p>View all</p><p>Flip Flop</p><p>Mule</p><p>Slider</p><p>Sport</p></div>
+                        <div><h4>Trainers</h4><p>View all</p><p>Easy</p><p>Fasten</p></div>
+                        <div><h4>Canvas</h4><p>View all</p><p>Lace Up</p><p>Slip On</p></div>
+                        <div><h4>Shoes</h4><p>View all</p><p>Brogue</p><p>Casual</p><p>Easy</p><p>Fasten</p><p>Lace up</p><p>Leather</p><p>Loafer</p><p>Oxford</p></div>
+                        <div><h4>Safety Footwear</h4><p>View all</p><p>Boots</p><p>Shoes</p><p>Steel toe cap</p><p>Trainers</p></div>
+                        <div><h4>Boots</h4><p>View all</p><p>Ankle</p><p>Chelsea</p><p>Desert</p><p>Lace up</p><p>Leather</p><p>Pull on</p></div>
+                        <div><h4>Slippers</h4><p>View all</p><p>Full</p><p>Moccasin</p><p>Mule</p></div>
+                    </div>
+                </div>
+            </li>
+
+            <li><a href="{% url 'brands' %}">Brands</a></li>
+            <li><a href="{% url 'offers' %}">Offers</a></li>
+
+        </ul>
+    </div>
+</nav>
+
+
+
+<div class="hero-carousel">
+
+    {% for banner in banners %}
+    <div class="slide {% if forloop.first %}active{% endif %}">
+        <img src="{{ banner.image.url }}" alt="{{ banner.title }}">
+
+        <div class="content {{ banner.button_position }}">
+            <div class="text-box">
+                <h2>{{ banner.title }}</h2>
+                <p>{{ banner.subtitle }}</p>
+                <a href="#" class="btn">{{ banner.button_text }}</a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+
+    <!-- Dots -->
+    <div class="dots">
+        {% for banner in banners %}
+        <span class="dot {% if forloop.first %}active{% endif %}"></span>
+        {% endfor %}
+    </div>
+
+</div>
+
+
+<script>
+let slides = document.querySelectorAll('.slide');
+let dots = document.querySelectorAll('.dot');
+let index = 0;
+
+function showSlide(i) {
+    slides.forEach(s => s.classList.remove('active'));
+    dots.forEach(d => d.classList.remove('active'));
+    slides[i].classList.add('active');
+    dots[i].classList.add('active');
+}
+
+setInterval(() => {
+    index = (index + 1) % slides.length;
+    showSlide(index);
+}, 4000);
+</script>
+
+
+
+<div class="overview">
+  <h1>Overview</h1>
+ 
+    <p>
+        "Explore our curated selection of high-quality shoes for every occasion. From durable athletic shoes designed for
+        peak performance to stylish casual sneakers and elegant dress shoes, we offer a diverse range of footwear to suit your
+        needs. Our user-friendly interface makes it easy to browse our collection and find the perfect pair, while detailed
+        product descriptions and high-quality images ensure you make an informed decision. Join our community of style
+        and discover your next favorite shoe!"
+    </p>
+
+</div>
+
+
+
+<h2 class="section-title">What are you looking for?</h2>
+
+<div class="category-container">
+    {% for banner in bannersed %}
+        <div class="category-card"
+             onclick="window.location.href='{% url banner.url_name %}'">
+            <img src="{{ banner.image.url }}" alt="{{ banner.title }}">
+            <h3>{{ banner.title }}</h3>
+        </div>
+    {% endfor %}
+</div>
+
+{% endblock %}

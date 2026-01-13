@@ -1,0 +1,47 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>StepUp</title>
+
+    <!-- Libre Baskerville -->
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'mainapp/css/style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-left">
+        {% if logo %}
+            <img src="{{ logo.logo.url }}" class="logo">
+        {% endif %}
+
+        <div class="search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" placeholder="Search here">
+        </div>
+    </div>
+
+    <ul class="nav-links">
+        <li>Home</li>
+        <li>About Us</li>
+        <li>Contact Us</li>
+        <li>Log in</li>
+        <li class="cart">
+            cart🛒
+            <span class="badge">1</span>
+        </li>
+    </ul>
+</nav>
+
+<!-- 🔥 THIS IS REQUIRED -->
+{% block content %}
+{% endblock %}
+
+
+
+
+</body>
+</html>

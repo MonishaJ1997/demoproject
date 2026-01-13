@@ -1,0 +1,405 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Libre Baskerville', serif;
+}
+
+.navbar {
+    background-color: #2f4f4f;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    width: 75px;
+}
+
+.search-box {
+    background: white;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 8px 15px;
+    width: 420px;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+    margin-left: 8px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li {
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.nav-links li.active {
+    color: #ffb6b6;
+}
+
+.cart {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -6px;
+    right: -10px;
+    background: white;
+    color: red;
+    font-weight: bold;
+    font-size: 8px;
+    border-radius: 50%;
+    padding: 2px 6px;
+}
+body {
+    font-family: "Libre Baskerville", serif;
+    margin: 0;
+}
+
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 20px 0;
+    border-bottom: 1px solid #000;
+}
+
+.back {
+    position: absolute;
+    left: 20px;
+    text-decoration: none;
+    color: black;
+}
+
+.logo-text {
+    font-size: 36px;
+    font-weight: bold;
+}
+/*
+.menu-bar {
+    border-bottom: 1px solid #000;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 15px 0;
+    margin: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+.menu a.active {
+    color: red;
+}
+.menu-item {
+    position: static;  ⭐ VERY IMPORTANT 
+}
+
+
+.menu-item {
+    position: relative;
+}
+
+
+.mega-menu {
+    display: none;
+    position: absolute;
+    left: 0;
+    width: 100vw;
+    background: white;
+    border-top: 1px solid #000;
+    padding: 40px 80px;
+    z-index: 999;
+}
+
+.mega:hover .mega-menu {
+    display: block;
+}
+
+.mega-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 40px;
+}
+
+.mega-grid h4 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.mega-grid p {
+    margin: 4px 0;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.mega-grid p:hover {
+    text-decoration: underline;
+}
+*/
+/*
+.menu-bar {
+    border-bottom: 1px solid #000;
+    position: relative;   
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 15px 0;
+    margin: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+}
+
+.menu a.active {
+    color: red;
+}
+
+
+.menu-item {
+    position: static;
+}
+
+
+.mega-menu {
+    display: none;
+    position: absolute;
+
+    top: 100%;
+    left: 0;
+
+    width: 100vw;         
+    background: white;
+
+    border-top: 1px solid #000;
+    padding: 40px 80px;
+
+    z-index: 999;
+}
+
+
+.mega:hover .mega-menu {
+    display: block;
+}
+
+.mega-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 40px;
+}
+
+.mega-grid h4 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.mega-grid p {
+    margin: 4px 0;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.mega-grid p:hover {
+    text-decoration: underline;
+}
+*/
+
+.menu-bar {
+    border-bottom: 1px solid #000;
+    position: relative;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 15px 0;
+    margin: 0;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+}
+
+.menu a.active {
+    color: red;
+    font-weight: 600;
+}
+
+/* menu item */
+.menu-item {
+    position: static;
+}
+
+/* mega dropdown */
+.mega-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100vw;
+    background: #fff;
+    border-top: 1px solid #000;
+    padding: 40px 80px;
+    z-index: 999;
+}
+
+.mega:hover .mega-menu {
+    display: block;
+}
+
+.mega-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap: 40px;
+}
+
+.mega-grid h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.mega-grid p {
+    font-size: 15px;
+    margin: 4px 0;
+    cursor: pointer;
+}
+
+.mega-grid p:hover {
+    text-decoration: underline;
+}
+
+.menu a {
+    color: #000;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+.menu a.active {
+    color: red;
+    font-weight: 700;
+    border-bottom: 2px solid red;
+}
+
+
+.hero-carousel {
+    position: relative;
+    width: 100%;
+    height: 520px;
+    overflow: hidden;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+
+.slide.active {
+    opacity: 1;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* CONTENT POSITION */
+.content {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 420px;
+}
+
+.content.left {
+    left: 5%;
+}
+
+.content.right {
+    right: 5%;
+    text-align: right;
+}
+
+.text-box {
+    background: rgba(0,0,0,0.75);
+    color: #fff;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.text-box h2 {
+    font-family: 'Libre Baskerville', serif;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    background: white;
+    color: black;
+    padding: 10px 22px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+/* DOTS */
+.dots {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.dot {
+    height: 12px;
+    width: 12px;
+    background: #bbb;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 4px;
+}
+
+.dot.active {
+    background: black;
+}
